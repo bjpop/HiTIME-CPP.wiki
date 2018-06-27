@@ -1,4 +1,4 @@
-Notes about C++ performance:
+Notes about Cpp performance:
 
 - consider using std::vector::reserve when allocating new vectors, where we already know the size in advance.
 - if we know the size of the array in advance then td::array<T, N> might be even better than vector.
